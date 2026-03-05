@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="6wMIBd5z1EqCEig7VUPG_g" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="5c1a9283-dc34-4ca5-ab30-352ec996e499" CvElementArea="124, 431, 130, 37" CvTextArea="137, 443, 104, 16" CvTextArgument="Check Inventory" CvType="Button" DesignTimeRectangle="125, 432, 128, 35" DesignTimeScaleFactor="1" ElementType="Button" FullSelectorArgument="&lt;ctrl name='ACME System 1 - Vendor Inventory' role='document' /&gt;&lt;ctrl name='Check Inventory' role='push button' /&gt;" FuzzySelectorArgument="&lt;ctrl name='ACME System 1 - Vendor Inventory' role='document' /&gt;&lt;ctrl name='Check Inventory' role='push button' automationid='' check:text='Check Inventory' /&gt;" Guid="a3ee3cf6-4fd1-47e9-adc7-5415d711eb56" ScopeSelectorArgument="&lt;wnd app='browser.exe' cls='Chrome_WidgetWin_1' title='ACME System 1 - Vendor Inventory - Cốc Cốc' /&gt;" SearchSteps="Selector, FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="ed88ec5aea9177c68cca6cb7d818d8f5.png" xmlns="">0JSrjj_-hJEyvjwEltA8mKA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

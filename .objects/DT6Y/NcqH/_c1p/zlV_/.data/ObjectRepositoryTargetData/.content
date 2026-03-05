@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="-ujsTDY9eEaKgQV7iOapjA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="43f3a0a8-e057-45df-8fb2-7e3b6a7ca1e7" CvElementArea="116, 463, 487, 36" CvType="InputBox" DesignTimeRectangle="117, 463, 486, 35" DesignTimeScaleFactor="1" ElementType="InputBoxPassword" FullSelectorArgument="&lt;ctrl name='ACME System 1 - Log In' role='document' /&gt;&lt;ctrl name='Password:' role='editable text' /&gt;" FuzzySelectorArgument="&lt;ctrl name='ACME System 1 - Log In' role='document' /&gt;&lt;ctrl name='Password:' role='editable text' automationid='' /&gt;" Guid="6b78ff32-8b1d-45ee-9119-0bd7a5fea4f6" ScopeSelectorArgument="&lt;wnd app='browser.exe' cls='Chrome_WidgetWin_1' title='ACME System 1 - Log In - Cốc Cốc' /&gt;" SearchSteps="Selector, FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="43f3a0a8-e057-45df-8fb2-7e3b6a7ca1e7" CvTextArea="116, 442, 72, 13" CvTextArgument="Password:" CvType="Text" DesignTimeRectangle="117, 438, 72, 21" ElementType="InputBox" FullSelectorArgument="&lt;ctrl name='ACME System 1 - Log In' role='document' /&gt;&lt;ctrl idx='3' role='editable text' /&gt;" FuzzySelectorArgument="&lt;ctrl name='ACME System 1 - Log In' role='document' /&gt;&lt;ctrl automationid='' role='editable text' /&gt;" Guid="4afcad15-c2fd-412a-9d62-f73800e0f8c9" SearchSteps="Selector, FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="de9380a790e8a0627ee9ac65eb4ccf2e.png" xmlns="">0Yce_kiVAi0ilP6bYXa9zZg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

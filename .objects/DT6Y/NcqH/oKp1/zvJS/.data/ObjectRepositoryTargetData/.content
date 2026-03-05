@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="Qwrs2EM3Fke-dzLtq2FCRg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="a6d5a834-4452-4d63-8f27-ee75d3b77e9d" CvTextArea="357, 443, 108, 16" CvType="AnyWordGroup" DesignTimeRectangle="338, 437, 249, 27" DesignTimeScaleFactor="1" ElementType="Text" FullSelectorArgument="&lt;ctrl name='ACME System 1 - Dashboard' role='document' /&gt;&lt;ctrl name='Vendor Inventory' role='link' /&gt;" FuzzySelectorArgument="&lt;ctrl name='ACME System 1 - Dashboard' role='document' /&gt;&lt;ctrl role='link' automationid='' /&gt;" Guid="eccea796-6500-437a-a319-49828995f2a1" ScopeSelectorArgument="&lt;wnd app='browser.exe' cls='Chrome_WidgetWin_1' title='ACME System 1 - Dashboard - Cốc Cốc' /&gt;" SearchSteps="Selector, FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="a6d5a834-4452-4d63-8f27-ee75d3b77e9d" CvTextArea="357, 443, 108, 16" CvTextArgument="Vendor Inventory" CvType="Text" DesignTimeRectangle="357, 443, 108, 16" ElementType="Text" Guid="b0663c56-4d63-46c5-9cd7-48edcff5bb4c" SearchSteps="CV" TargetType="ComputerVisionBased" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="fa4d11f28dc3a443ee2c6bcf544973aa.png" xmlns="">0saM1bJM-7EaQgQhb96VDUg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

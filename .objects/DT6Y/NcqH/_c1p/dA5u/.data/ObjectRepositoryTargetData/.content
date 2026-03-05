@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="-9nNhBFDJ0-88bIBYOoIMw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="cd56c702-819d-4408-adb7-eb1310be00e1" CvElementArea="116, 553, 63, 36" CvTextArea="129, 564, 37, 16" CvTextArgument="Login" CvType="Button" DesignTimeRectangle="117, 554, 61, 35" DesignTimeScaleFactor="1" ElementType="Button" FullSelectorArgument="&lt;ctrl name='ACME System 1 - Log In' role='document' /&gt;&lt;ctrl name='Login' role='push button' /&gt;" FuzzySelectorArgument="&lt;ctrl name='ACME System 1 - Log In' role='document' /&gt;&lt;ctrl name='Login' role='push button' automationid='' check:text='Login' /&gt;" Guid="a26cd79a-1d00-40e3-89f6-68ac9f0849d8" ScopeSelectorArgument="&lt;wnd app='browser.exe' cls='Chrome_WidgetWin_1' title='ACME System 1 - Log In - Cốc Cốc' /&gt;" SearchSteps="Selector, FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="cd56c702-819d-4408-adb7-eb1310be00e1" CvElementArea="180, 553, 173, 36" CvTextArea="194, 564, 147, 16" CvTextArgument="Forgot Your Password?" CvType="Button" DesignTimeRectangle="181, 554, 173, 35" ElementType="Text" FullSelectorArgument="&lt;ctrl name='ACME System 1 - Log In' role='document' /&gt;&lt;ctrl name='Forgot Your Password?' role='link' /&gt;" FuzzySelectorArgument="&lt;ctrl name='ACME System 1 - Log In' role='document' /&gt;&lt;ctrl name='Forgot Your Password?' role='link' automationid='' check:text='Forgot Your Password?' /&gt;" Guid="3b48e494-bc5d-4f2d-a8dc-b85d9c153be2" SearchSteps="Selector, FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="29270b5f31dc6c46973a392eedf6e570.png" xmlns="">04k9X-M1Zz0KFObO2LDy6QA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

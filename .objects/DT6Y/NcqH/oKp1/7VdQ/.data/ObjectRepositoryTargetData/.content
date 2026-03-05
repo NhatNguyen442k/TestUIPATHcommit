@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="WfwpjxhjC0WgZ9lvjp7OZQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="49a26b3e-6d29-4b4a-a855-a2172d09d0e2" CvElementArea="116, 186, 205, 50" CvTextArea="194, 202, 66, 16" CvTextArgument="Invoices" CvType="Button" DesignTimeRectangle="117, 188, 201, 47" DesignTimeScaleFactor="1" ElementType="Button" FullSelectorArgument="&lt;ctrl name='ACME System 1 - Dashboard' role='document' /&gt;&lt;ctrl name=' Invoices' role='push button' /&gt;" FuzzySelectorArgument="&lt;ctrl name='ACME System 1 - Dashboard' role='document' /&gt;&lt;ctrl name=' Invoices' role='push button' automationid='' check:text='Invoices' /&gt;" Guid="ae471090-6507-4c00-a949-4767006ff999" ScopeSelectorArgument="&lt;wnd app='browser.exe' cls='Chrome_WidgetWin_1' title='ACME System 1 - Dashboard - Cốc Cốc' /&gt;" SearchSteps="Selector, FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="9c254b69644513f68fc2ca85ca544db8.png" xmlns="">0OuO9-HXUlUOr_DX6aZT6QQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,596 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="Two" sap2010:ExpressionActivityEditor.ExpressionActivityEditor="C#" sap2010:WorkflowViewState.IdRef="ActivityBuilder_1" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:s="clr-namespace:System;assembly=System.Private.CoreLib" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:uix="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Text</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>GlobalConstantsNamespace</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>System.Reflection</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>UiPath.UIAutomationNext.Enums</x:String>
+      <x:String>UiPath.UIAutomationCore.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Models</x:String>
+      <x:String>System.Security</x:String>
+      <x:String>UiPath.UIAutomationNext.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Models.CV</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities.Services.RuntimeAnalyze</x:String>
+      <x:String>System.Activities.Runtime.Collections</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>UiPath.Platform.ObjectLibrary</x:String>
+      <x:String>UiPath.Platform.SyncObjects</x:String>
+      <x:String>System.ComponentModel</x:String>
+      <x:String>System.Linq.Expressions</x:String>
+      <x:String>System.Numerics</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <sco:Collection x:TypeArguments="AssemblyReference">
+      <AssemblyReference>Microsoft.CSharp</AssemblyReference>
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Net.Mail</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization</AssemblyReference>
+      <AssemblyReference>System.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.ServiceModel.Activities</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>System.Reflection.DispatchProxy</AssemblyReference>
+      <AssemblyReference>System.Reflection.TypeExtensions</AssemblyReference>
+      <AssemblyReference>System.Reflection.Metadata</AssemblyReference>
+      <AssemblyReference>System.Drawing.Primitives</AssemblyReference>
+      <AssemblyReference>System.Drawing.Common</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationCore</AssemblyReference>
+      <AssemblyReference>System.Security.Permissions</AssemblyReference>
+      <AssemblyReference>System.Runtime.InteropServices</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Testing.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Mail.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.EventBasedAsync</AssemblyReference>
+      <AssemblyReference>PresentationFramework</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Primitives</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities.Design</AssemblyReference>
+      <AssemblyReference>System.Memory.Data</AssemblyReference>
+      <AssemblyReference>System.Console</AssemblyReference>
+      <AssemblyReference>System.Configuration.ConfigurationManager</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>System.Private.Uri</AssemblyReference>
+      <AssemblyReference>System.Linq.Async</AssemblyReference>
+      <AssemblyReference>System.Collections</AssemblyReference>
+      <AssemblyReference>System.Collections.NonGeneric</AssemblyReference>
+      <AssemblyReference>System.Linq.Expressions</AssemblyReference>
+      <AssemblyReference>System.Runtime.Numerics</AssemblyReference>
+    </sco:Collection>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence DisplayName="Two" sap:VirtualizedContainerService.HintSize="653,1591" sap2010:WorkflowViewState.IdRef="Sequence_1">
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <Sequence DisplayName="Sequence - ACME Bank" sap:VirtualizedContainerService.HintSize="653,1568" sap2010:WorkflowViewState.IdRef="Sequence_2">
+      <Sequence.Variables>
+        <Variable x:TypeArguments="ui:QueueItem" Name="outputTransaction" />
+      </Sequence.Variables>
+      <sap:WorkflowViewStateService.ViewState>
+        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+          <x:Boolean x:Key="IsPinned">False</x:Boolean>
+        </scg:Dictionary>
+      </sap:WorkflowViewStateService.ViewState>
+      <ui:GetQueueItem ContinueOnError="{x:Null}" TimeoutMS="{x:Null}" DisplayName="Get Transaction Item" FolderPath="DemoRobotFolder" sap:VirtualizedContainerService.HintSize="619,175" sap2010:WorkflowViewState.IdRef="GetQueueItem_1" QueueType="Queue_Bank">
+        <ui:GetQueueItem.TransactionItem>
+          <OutArgument x:TypeArguments="ui:QueueItem">
+            <CSharpReference x:TypeArguments="ui:QueueItem" sap2010:WorkflowViewState.IdRef="CSharpReference`1_1">outputTransaction</CSharpReference>
+          </OutArgument>
+        </ui:GetQueueItem.TransactionItem>
+        <sap:WorkflowViewStateService.ViewState>
+          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+            <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+            <x:Boolean x:Key="IsPinned">False</x:Boolean>
+          </scg:Dictionary>
+        </sap:WorkflowViewStateService.ViewState>
+      </ui:GetQueueItem>
+      <If sap:VirtualizedContainerService.HintSize="619,1310" sap2010:WorkflowViewState.IdRef="If_1">
+        <If.Condition>
+          <InArgument x:TypeArguments="x:Boolean">
+            <CSharpValue x:TypeArguments="x:Boolean" sap2010:WorkflowViewState.IdRef="CSharpValue`1_1">outputTransaction != null</CSharpValue>
+          </InArgument>
+        </If.Condition>
+        <sap:WorkflowViewStateService.ViewState>
+          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+            <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+            <x:Boolean x:Key="IsPinned">False</x:Boolean>
+          </scg:Dictionary>
+        </sap:WorkflowViewStateService.ViewState>
+        <If.Then>
+          <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="585,976" sap2010:WorkflowViewState.IdRef="Sequence_5">
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                <x:Boolean x:Key="IsPinned">False</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+            <TryCatch DisplayName="Try Catch" sap:VirtualizedContainerService.HintSize="551,916" sap2010:WorkflowViewState.IdRef="TryCatch_1">
+              <TryCatch.Variables>
+                <Variable x:TypeArguments="x:String" Name="FirstName" />
+                <Variable x:TypeArguments="x:String" Name="LastName" />
+                <Variable x:TypeArguments="x:String" Name="City" />
+                <Variable x:TypeArguments="x:String" Name="Phone" />
+                <Variable x:TypeArguments="x:String" Name="Email" />
+                <Variable x:TypeArguments="x:String" Name="Age" />
+                <Variable x:TypeArguments="x:String" Name="Number" />
+              </TryCatch.Variables>
+              <sap:WorkflowViewStateService.ViewState>
+                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                  <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                </scg:Dictionary>
+              </sap:WorkflowViewStateService.ViewState>
+              <TryCatch.Try>
+                <Sequence sap:VirtualizedContainerService.HintSize="513,665" sap2010:WorkflowViewState.IdRef="Sequence_4">
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                      <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                  <ui:MultipleAssign DisplayName="Multiple Assign" sap:VirtualizedContainerService.HintSize="479,334" sap2010:WorkflowViewState.IdRef="MultipleAssign_1">
+                    <ui:MultipleAssign.AssignOperations>
+                      <scg:List x:TypeArguments="ui:AssignOperation" Capacity="8">
+                        <ui:AssignOperation sap:VirtualizedContainerService.HintSize="334,25" sap2010:WorkflowViewState.IdRef="AssignOperation_1">
+                          <ui:AssignOperation.To>
+                            <OutArgument x:TypeArguments="x:String">
+                              <CSharpReference x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpReference`1_2">FirstName</CSharpReference>
+                            </OutArgument>
+                          </ui:AssignOperation.To>
+                          <ui:AssignOperation.Value>
+                            <InArgument x:TypeArguments="x:String">
+                              <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_15">outputTransaction.SpecificContent["in_FirstName"].ToString()</CSharpValue>
+                            </InArgument>
+                          </ui:AssignOperation.Value>
+                        </ui:AssignOperation>
+                        <ui:AssignOperation sap2010:WorkflowViewState.IdRef="AssignOperation_2">
+                          <ui:AssignOperation.To>
+                            <OutArgument x:TypeArguments="x:String">
+                              <CSharpReference x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpReference`1_3">LastName</CSharpReference>
+                            </OutArgument>
+                          </ui:AssignOperation.To>
+                          <ui:AssignOperation.Value>
+                            <InArgument x:TypeArguments="x:String">
+                              <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_16">outputTransaction.SpecificContent["in_LastName"].ToString()</CSharpValue>
+                            </InArgument>
+                          </ui:AssignOperation.Value>
+                        </ui:AssignOperation>
+                        <ui:AssignOperation sap2010:WorkflowViewState.IdRef="AssignOperation_3">
+                          <ui:AssignOperation.To>
+                            <OutArgument x:TypeArguments="x:String">
+                              <CSharpReference x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpReference`1_4">City</CSharpReference>
+                            </OutArgument>
+                          </ui:AssignOperation.To>
+                          <ui:AssignOperation.Value>
+                            <InArgument x:TypeArguments="x:String">
+                              <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_4">outputTransaction.SpecificContent["in_City"].ToString()</CSharpValue>
+                            </InArgument>
+                          </ui:AssignOperation.Value>
+                        </ui:AssignOperation>
+                        <ui:AssignOperation sap2010:WorkflowViewState.IdRef="AssignOperation_4">
+                          <ui:AssignOperation.To>
+                            <OutArgument x:TypeArguments="x:String">
+                              <CSharpReference x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpReference`1_5">Phone</CSharpReference>
+                            </OutArgument>
+                          </ui:AssignOperation.To>
+                          <ui:AssignOperation.Value>
+                            <InArgument x:TypeArguments="x:String">
+                              <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_5">outputTransaction.SpecificContent["in_Phone"].ToString()</CSharpValue>
+                            </InArgument>
+                          </ui:AssignOperation.Value>
+                        </ui:AssignOperation>
+                        <ui:AssignOperation sap2010:WorkflowViewState.IdRef="AssignOperation_5">
+                          <ui:AssignOperation.To>
+                            <OutArgument x:TypeArguments="x:String">
+                              <CSharpReference x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpReference`1_6">Email</CSharpReference>
+                            </OutArgument>
+                          </ui:AssignOperation.To>
+                          <ui:AssignOperation.Value>
+                            <InArgument x:TypeArguments="x:String">
+                              <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_6">outputTransaction.SpecificContent["in_Email"].ToString()</CSharpValue>
+                            </InArgument>
+                          </ui:AssignOperation.Value>
+                        </ui:AssignOperation>
+                        <ui:AssignOperation sap2010:WorkflowViewState.IdRef="AssignOperation_6">
+                          <ui:AssignOperation.To>
+                            <OutArgument x:TypeArguments="x:String">
+                              <CSharpReference x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpReference`1_9">Age</CSharpReference>
+                            </OutArgument>
+                          </ui:AssignOperation.To>
+                          <ui:AssignOperation.Value>
+                            <InArgument x:TypeArguments="x:String">
+                              <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_19">outputTransaction.SpecificContent["in_Age"].ToString()</CSharpValue>
+                            </InArgument>
+                          </ui:AssignOperation.Value>
+                        </ui:AssignOperation>
+                        <ui:AssignOperation sap2010:WorkflowViewState.IdRef="AssignOperation_7">
+                          <ui:AssignOperation.To>
+                            <OutArgument x:TypeArguments="x:String">
+                              <CSharpReference x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpReference`1_10">Number</CSharpReference>
+                            </OutArgument>
+                          </ui:AssignOperation.To>
+                          <ui:AssignOperation.Value>
+                            <InArgument x:TypeArguments="x:String">
+                              <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_20">outputTransaction.SpecificContent["in_Number"].ToString()</CSharpValue>
+                            </InArgument>
+                          </ui:AssignOperation.Value>
+                        </ui:AssignOperation>
+                      </scg:List>
+                    </ui:MultipleAssign.AssignOperations>
+                  </ui:MultipleAssign>
+                  <uix:NApplicationCard AttachMode="ByInstance" DisplayName="ACME System 1 - Add Account - Cốc Cốc" sap:VirtualizedContainerService.HintSize="479,57" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" ScopeGuid="5b1b3016-44e5-4706-a6af-3c414e9553e4" Version="V2">
+                    <uix:NApplicationCard.Body>
+                      <ActivityAction x:TypeArguments="x:Object">
+                        <ActivityAction.Argument>
+                          <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+                        </ActivityAction.Argument>
+                        <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="416,3043" sap2010:WorkflowViewState.IdRef="Sequence_3">
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                          <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into 'editable text'" EmptyFieldMode="SingleLine" sap:VirtualizedContainerService.HintSize="382,286" sap2010:WorkflowViewState.IdRef="NTypeInto_1" ScopeIdentifier="5b1b3016-44e5-4706-a6af-3c414e9553e4" Version="V4">
+                            <uix:NTypeInto.Target>
+                              <uix:TargetAnchorable CVScreenId="0958700f-49b0-47d5-afff-cf43ccbd6b9e" ContentHash="Sj0SNJlu-kedhiYjFV6Ctg" CvElementArea="116, 383, 487, 36" CvType="InputBox" DesignTimeRectangle="117, 383, 486, 35" DesignTimeScaleFactor="1" ElementType="InputBox" FuzzySelectorArgument="&lt;ctrl name='ACME System 1 - Add Account' role='document' /&gt;&lt;ctrl automationid='' role='editable text' /&gt;" Guid="219c4658-7275-4178-ab9f-82680773be5b" InformativeScreenshot="9b1fd33c67100309ae6c2037f3853025.png" Reference="ID-yrITCO0O6bPjQTFY_8w/EaVWygqGlEu_2mi16ja1Gg" ScopeSelectorArgument="&lt;wnd app='browser.exe' cls='Chrome_WidgetWin_1' title='ACME System 1 - Add Account - Cốc Cốc' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+                                <uix:TargetAnchorable.Anchors>
+                                  <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                    <uix:Target CVScreenId="0958700f-49b0-47d5-afff-cf43ccbd6b9e" CvTextArea="116, 362, 78, 13" CvTextArgument="First Name:" CvType="Text" DesignTimeRectangle="116, 362, 78, 13" ElementType="InputBox" FuzzySelectorArgument="&lt;ctrl name='ACME System 1 - Add Account' role='document' /&gt;&lt;ctrl role='editable text' automationid='' /&gt;" Guid="d834b0b9-9753-4462-add3-36b0d5e7db6a" SearchSteps="FuzzySelector, CV" />
+                                  </scg:List>
+                                </uix:TargetAnchorable.Anchors>
+                              </uix:TargetAnchorable>
+                            </uix:NTypeInto.Target>
+                            <uix:NTypeInto.Text>
+                              <InArgument x:TypeArguments="x:String">
+                                <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_9">FirstName</CSharpValue>
+                              </InArgument>
+                            </uix:NTypeInto.Text>
+                            <uix:NTypeInto.VerifyOptions>
+                              <uix:VerifyExecutionTypeIntoOptions DisplayName="{x:Null}" Mode="Appears">
+                                <uix:VerifyExecutionTypeIntoOptions.Retry>
+                                  <InArgument x:TypeArguments="x:Boolean" />
+                                </uix:VerifyExecutionTypeIntoOptions.Retry>
+                                <uix:VerifyExecutionTypeIntoOptions.Timeout>
+                                  <InArgument x:TypeArguments="x:Double" />
+                                </uix:VerifyExecutionTypeIntoOptions.Timeout>
+                              </uix:VerifyExecutionTypeIntoOptions>
+                            </uix:NTypeInto.VerifyOptions>
+                          </uix:NTypeInto>
+                          <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into 'editable text(1)'" EmptyFieldMode="SingleLine" sap:VirtualizedContainerService.HintSize="382,286" sap2010:WorkflowViewState.IdRef="NTypeInto_2" ScopeIdentifier="5b1b3016-44e5-4706-a6af-3c414e9553e4" Version="V4">
+                            <uix:NTypeInto.Target>
+                              <uix:TargetAnchorable CVScreenId="0958700f-49b0-47d5-afff-cf43ccbd6b9e" ContentHash="szq7HmYkPke4nZq2SyoLdw" CvElementArea="116, 457, 487, 36" CvType="InputBox" DesignTimeRectangle="117, 457, 486, 35" DesignTimeScaleFactor="1" ElementType="InputBox" FuzzySelectorArgument="&lt;ctrl name='ACME System 1 - Add Account' role='document' /&gt;&lt;ctrl automationid='' role='editable text' /&gt;" Guid="553117a4-d3c3-4b5c-93c8-11d72589b116" InformativeScreenshot="68b6e7191288a3e525db8d7553fed470.png" Reference="ID-yrITCO0O6bPjQTFY_8w/ZQRTLvD3S02vVlsgc6z-_w" ScopeSelectorArgument="&lt;wnd app='browser.exe' cls='Chrome_WidgetWin_1' title='ACME System 1 - Add Account - Cốc Cốc' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+                                <uix:TargetAnchorable.Anchors>
+                                  <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                    <uix:Target CVScreenId="0958700f-49b0-47d5-afff-cf43ccbd6b9e" CvTextArea="116, 436, 77, 13" CvTextArgument="Last Name:" CvType="Text" DesignTimeRectangle="117, 432, 76, 21" ElementType="InputBox" FullSelectorArgument="&lt;ctrl name='ACME System 1 - Add Account' role='document' /&gt;&lt;ctrl idx='3' role='editable text' /&gt;" FuzzySelectorArgument="&lt;ctrl name='ACME System 1 - Add Account' role='document' /&gt;&lt;ctrl automationid='' role='editable text' /&gt;" Guid="33064d9e-0b06-4784-aec7-4d70dbac7c98" SearchSteps="Selector, FuzzySelector, CV" />
+                                  </scg:List>
+                                </uix:TargetAnchorable.Anchors>
+                              </uix:TargetAnchorable>
+                            </uix:NTypeInto.Target>
+                            <uix:NTypeInto.Text>
+                              <InArgument x:TypeArguments="x:String">
+                                <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_10">LastName</CSharpValue>
+                              </InArgument>
+                            </uix:NTypeInto.Text>
+                            <uix:NTypeInto.VerifyOptions>
+                              <uix:VerifyExecutionTypeIntoOptions DisplayName="{x:Null}" Mode="Appears">
+                                <uix:VerifyExecutionTypeIntoOptions.Retry>
+                                  <InArgument x:TypeArguments="x:Boolean" />
+                                </uix:VerifyExecutionTypeIntoOptions.Retry>
+                                <uix:VerifyExecutionTypeIntoOptions.Timeout>
+                                  <InArgument x:TypeArguments="x:Double" />
+                                </uix:VerifyExecutionTypeIntoOptions.Timeout>
+                              </uix:VerifyExecutionTypeIntoOptions>
+                            </uix:NTypeInto.VerifyOptions>
+                          </uix:NTypeInto>
+                          <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into 'editable text(2)'" EmptyFieldMode="SingleLine" sap:VirtualizedContainerService.HintSize="382,286" sap2010:WorkflowViewState.IdRef="NTypeInto_3" ScopeIdentifier="5b1b3016-44e5-4706-a6af-3c414e9553e4" Version="V4">
+                            <uix:NTypeInto.Target>
+                              <uix:TargetAnchorable CVScreenId="0958700f-49b0-47d5-afff-cf43ccbd6b9e" ContentHash="3pl1eG9A6UqNidnKELpWoQ" CvElementArea="116, 531, 487, 36" CvType="InputBox" DesignTimeRectangle="117, 531, 486, 35" DesignTimeScaleFactor="1" ElementType="InputBox" FuzzySelectorArgument="&lt;ctrl name='ACME System 1 - Add Account' role='document' /&gt;&lt;ctrl automationid='' role='editable text' /&gt;" Guid="c39fb2f8-85fc-4173-ae16-dd34f73696c1" InformativeScreenshot="393e9cd27f837375d45dc5a38c3f39f8.png" Reference="ID-yrITCO0O6bPjQTFY_8w/LG3vd2qgMk-4VILm_BolLA" ScopeSelectorArgument="&lt;wnd app='browser.exe' cls='Chrome_WidgetWin_1' title='ACME System 1 - Add Account - Cốc Cốc' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+                                <uix:TargetAnchorable.Anchors>
+                                  <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                    <uix:Target CVScreenId="0958700f-49b0-47d5-afff-cf43ccbd6b9e" CvTextArea="116, 510, 102, 16" CvTextArgument="City, State, Zip:" CvType="Text" DesignTimeRectangle="117, 506, 102, 21" ElementType="InputBox" FullSelectorArgument="&lt;ctrl name='ACME System 1 - Add Account' role='document' /&gt;&lt;ctrl idx='5' role='editable text' /&gt;" FuzzySelectorArgument="&lt;ctrl name='ACME System 1 - Add Account' role='document' /&gt;&lt;ctrl automationid='' role='editable text' /&gt;" Guid="c60eedd8-df9a-472f-ab16-c1f4ba92ea69" SearchSteps="Selector, FuzzySelector, CV" />
+                                  </scg:List>
+                                </uix:TargetAnchorable.Anchors>
+                              </uix:TargetAnchorable>
+                            </uix:NTypeInto.Target>
+                            <uix:NTypeInto.Text>
+                              <InArgument x:TypeArguments="x:String">
+                                <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_11">City</CSharpValue>
+                              </InArgument>
+                            </uix:NTypeInto.Text>
+                            <uix:NTypeInto.VerifyOptions>
+                              <uix:VerifyExecutionTypeIntoOptions DisplayName="{x:Null}" Mode="Appears">
+                                <uix:VerifyExecutionTypeIntoOptions.Retry>
+                                  <InArgument x:TypeArguments="x:Boolean" />
+                                </uix:VerifyExecutionTypeIntoOptions.Retry>
+                                <uix:VerifyExecutionTypeIntoOptions.Timeout>
+                                  <InArgument x:TypeArguments="x:Double" />
+                                </uix:VerifyExecutionTypeIntoOptions.Timeout>
+                              </uix:VerifyExecutionTypeIntoOptions>
+                            </uix:NTypeInto.VerifyOptions>
+                          </uix:NTypeInto>
+                          <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into 'editable text(3)'" EmptyFieldMode="SingleLine" sap:VirtualizedContainerService.HintSize="382,286" sap2010:WorkflowViewState.IdRef="NTypeInto_4" ScopeIdentifier="5b1b3016-44e5-4706-a6af-3c414e9553e4" Version="V4">
+                            <uix:NTypeInto.Target>
+                              <uix:TargetAnchorable CVScreenId="0958700f-49b0-47d5-afff-cf43ccbd6b9e" ContentHash="H2AsPuWkekCkPUaEz7ilFg" CvElementArea="116, 605, 488, 36" CvType="InputBox" DesignTimeRectangle="117, 605, 486, 35" DesignTimeScaleFactor="1" ElementType="InputBox" FuzzySelectorArgument="&lt;ctrl name='ACME System 1 - Add Account' role='document' /&gt;&lt;ctrl automationid='' role='editable text' /&gt;" Guid="67362823-7686-4c9e-b706-888ce4a167df" InformativeScreenshot="1e0f7c1a955f4428d71de9fd630fa1d7.png" Reference="ID-yrITCO0O6bPjQTFY_8w/xRGU3rRI-kGZC9vZCRjN5Q" ScopeSelectorArgument="&lt;wnd app='browser.exe' cls='Chrome_WidgetWin_1' title='ACME System 1 - Add Account - Cốc Cốc' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+                                <uix:TargetAnchorable.Anchors>
+                                  <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                    <uix:Target CVScreenId="0958700f-49b0-47d5-afff-cf43ccbd6b9e" CvTextArea="117, 584, 48, 13" CvTextArgument="Phone:" CvType="Text" DesignTimeRectangle="117, 580, 48, 21" ElementType="InputBox" FullSelectorArgument="&lt;ctrl name='ACME System 1 - Add Account' role='document' /&gt;&lt;ctrl idx='7' role='editable text' /&gt;" FuzzySelectorArgument="&lt;ctrl name='ACME System 1 - Add Account' role='document' /&gt;&lt;ctrl automationid='' role='editable text' /&gt;" Guid="1656a1bd-97d0-4e0d-88fa-5c78208f4f02" SearchSteps="Selector, FuzzySelector, CV" />
+                                  </scg:List>
+                                </uix:TargetAnchorable.Anchors>
+                              </uix:TargetAnchorable>
+                            </uix:NTypeInto.Target>
+                            <uix:NTypeInto.Text>
+                              <InArgument x:TypeArguments="x:String">
+                                <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_12">Phone</CSharpValue>
+                              </InArgument>
+                            </uix:NTypeInto.Text>
+                            <uix:NTypeInto.VerifyOptions>
+                              <uix:VerifyExecutionTypeIntoOptions DisplayName="{x:Null}" Mode="Appears">
+                                <uix:VerifyExecutionTypeIntoOptions.Retry>
+                                  <InArgument x:TypeArguments="x:Boolean" />
+                                </uix:VerifyExecutionTypeIntoOptions.Retry>
+                                <uix:VerifyExecutionTypeIntoOptions.Timeout>
+                                  <InArgument x:TypeArguments="x:Double" />
+                                </uix:VerifyExecutionTypeIntoOptions.Timeout>
+                              </uix:VerifyExecutionTypeIntoOptions>
+                            </uix:NTypeInto.VerifyOptions>
+                          </uix:NTypeInto>
+                          <uix:NMouseScroll KeyModifiers="{x:Null}" Direction="Down" DisplayName="Mouse Scroll" sap:VirtualizedContainerService.HintSize="382,269" sap2010:WorkflowViewState.IdRef="NMouseScroll_1" InteractionMode="HardwareEvents" MovementUnits="10" Version="V4">
+                            <uix:NMouseScroll.SearchedElement>
+                              <uix:SearchedElement>
+                                <uix:SearchedElement.Target>
+                                  <uix:TargetAnchorable CVScreenId="6771bbe3-9c10-4f99-9ba1-bc49afdee15b" ContentHash="fFWBtKERd0Cn_B7xwJx0wA" CvElementArea="116, 481, 107, 37" CvTextArea="128, 493, 82, 13" CvTextArgument="Add Account" CvType="Button" DesignTimeRectangle="117, 482, 106, 35" DesignTimeScaleFactor="1" ElementType="Button" FullSelectorArgument="&lt;ctrl name='ACME System 1 - Add Account' role='document' /&gt;&lt;ctrl name='Add Account' role='push button' /&gt;" FuzzySelectorArgument="&lt;ctrl name='ACME System 1 - Add Account' role='document' /&gt;&lt;ctrl name='Add Account' role='push button' automationid='' check:text='Add Account' /&gt;" Guid="fd282536-3013-4f77-ae93-77860b484af5" InformativeScreenshot="125b5fcf0dcf7c70c5ea710544d49ca8.png" Reference="ID-yrITCO0O6bPjQTFY_8w/0VA9qYcahECl-qVTiHem3w" ScopeSelectorArgument="&lt;wnd app='browser.exe' cls='Chrome_WidgetWin_1' title='ACME System 1 - Add Account - Cốc Cốc' /&gt;" SearchSteps="Selector, FuzzySelector, CV" Version="V4" Visibility="Interactive" />
+                                </uix:SearchedElement.Target>
+                                <uix:SearchedElement.Timeout>
+                                  <InArgument x:TypeArguments="x:Double" />
+                                </uix:SearchedElement.Timeout>
+                              </uix:SearchedElement>
+                            </uix:NMouseScroll.SearchedElement>
+                          </uix:NMouseScroll>
+                          <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into 'editable text(4)'" EmptyFieldMode="SingleLine" sap:VirtualizedContainerService.HintSize="382,286" sap2010:WorkflowViewState.IdRef="NTypeInto_5" ScopeIdentifier="5b1b3016-44e5-4706-a6af-3c414e9553e4" Version="V4">
+                            <uix:NTypeInto.Target>
+                              <uix:TargetAnchorable CVScreenId="6771bbe3-9c10-4f99-9ba1-bc49afdee15b" ContentHash="mGmaJn6qSkmkrsR63ewSQg" CvElementArea="116, 284, 488, 36" CvType="InputBox" DesignTimeRectangle="117, 285, 486, 35" DesignTimeScaleFactor="1" ElementType="InputBox" FuzzySelectorArgument="&lt;ctrl name='ACME System 1 - Add Account' role='document' /&gt;&lt;ctrl automationid='' role='editable text' /&gt;" Guid="f62c13e7-d168-4def-be9d-09b3afb670fa" InformativeScreenshot="f463f3845d48d0c3d9409376950a1c50.png" Reference="ID-yrITCO0O6bPjQTFY_8w/KJAXwyXwvkCI1CrfVh_SQA" ScopeSelectorArgument="&lt;wnd app='browser.exe' cls='Chrome_WidgetWin_1' title='ACME System 1 - Add Account - Cốc Cốc' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+                                <uix:TargetAnchorable.Anchors>
+                                  <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                    <uix:Target CVScreenId="6771bbe3-9c10-4f99-9ba1-bc49afdee15b" CvTextArea="117, 264, 42, 13" CvTextArgument="Email:" CvType="Text" DesignTimeRectangle="117, 260, 43, 21" ElementType="InputBox" FullSelectorArgument="&lt;ctrl name='ACME System 1 - Add Account' role='document' /&gt;&lt;ctrl idx='9' role='editable text' /&gt;" FuzzySelectorArgument="&lt;ctrl name='ACME System 1 - Add Account' role='document' /&gt;&lt;ctrl automationid='' role='editable text' /&gt;" Guid="9e3be664-9aad-4599-83e6-12bec6319696" SearchSteps="Selector, FuzzySelector, CV" />
+                                  </scg:List>
+                                </uix:TargetAnchorable.Anchors>
+                              </uix:TargetAnchorable>
+                            </uix:NTypeInto.Target>
+                            <uix:NTypeInto.Text>
+                              <InArgument x:TypeArguments="x:String">
+                                <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_13">Email</CSharpValue>
+                              </InArgument>
+                            </uix:NTypeInto.Text>
+                            <uix:NTypeInto.VerifyOptions>
+                              <uix:VerifyExecutionTypeIntoOptions DisplayName="{x:Null}" Mode="Appears">
+                                <uix:VerifyExecutionTypeIntoOptions.Retry>
+                                  <InArgument x:TypeArguments="x:Boolean" />
+                                </uix:VerifyExecutionTypeIntoOptions.Retry>
+                                <uix:VerifyExecutionTypeIntoOptions.Timeout>
+                                  <InArgument x:TypeArguments="x:Double" />
+                                </uix:VerifyExecutionTypeIntoOptions.Timeout>
+                              </uix:VerifyExecutionTypeIntoOptions>
+                            </uix:NTypeInto.VerifyOptions>
+                          </uix:NTypeInto>
+                          <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into 'editable text(5)'" EmptyFieldMode="SingleLine" sap:VirtualizedContainerService.HintSize="382,286" sap2010:WorkflowViewState.IdRef="NTypeInto_6" ScopeIdentifier="5b1b3016-44e5-4706-a6af-3c414e9553e4" Version="V4">
+                            <uix:NTypeInto.Target>
+                              <uix:TargetAnchorable CVScreenId="6771bbe3-9c10-4f99-9ba1-bc49afdee15b" ContentHash="9jSouHTv-ESp1sK-iFQCXA" CvElementArea="116, 358, 487, 36" CvType="InputBox" DesignTimeRectangle="117, 359, 486, 35" DesignTimeScaleFactor="1" ElementType="InputBox" FuzzySelectorArgument="&lt;ctrl name='ACME System 1 - Add Account' role='document' /&gt;&lt;ctrl automationid='' role='editable text' /&gt;" Guid="16ef4b4d-b084-4416-9755-1fbcf070a2c1" InformativeScreenshot="2e05703abb68dce80bb29ba301f6d4ac.png" Reference="ID-yrITCO0O6bPjQTFY_8w/9hNffGGwNE-aOolGA6C11g" ScopeSelectorArgument="&lt;wnd app='browser.exe' cls='Chrome_WidgetWin_1' title='ACME System 1 - Add Account - Cốc Cốc' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+                                <uix:TargetAnchorable.Anchors>
+                                  <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                    <uix:Target CVScreenId="6771bbe3-9c10-4f99-9ba1-bc49afdee15b" CvTextArea="116, 338, 32, 16" CvTextArgument="Age:" CvType="Text" DesignTimeRectangle="117, 334, 32, 21" ElementType="InputBox" FullSelectorArgument="&lt;ctrl name='ACME System 1 - Add Account' role='document' /&gt;&lt;ctrl idx='11' role='editable text' /&gt;" FuzzySelectorArgument="&lt;ctrl name='ACME System 1 - Add Account' role='document' /&gt;&lt;ctrl automationid='' role='editable text' /&gt;" Guid="5bca59cc-0cc2-42a5-9161-b4b3a635991c" SearchSteps="Selector, FuzzySelector, CV" />
+                                  </scg:List>
+                                </uix:TargetAnchorable.Anchors>
+                              </uix:TargetAnchorable>
+                            </uix:NTypeInto.Target>
+                            <uix:NTypeInto.Text>
+                              <InArgument x:TypeArguments="x:String">
+                                <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_21">Age</CSharpValue>
+                              </InArgument>
+                            </uix:NTypeInto.Text>
+                            <uix:NTypeInto.VerifyOptions>
+                              <uix:VerifyExecutionTypeIntoOptions DisplayName="{x:Null}" Mode="Appears">
+                                <uix:VerifyExecutionTypeIntoOptions.Retry>
+                                  <InArgument x:TypeArguments="x:Boolean" />
+                                </uix:VerifyExecutionTypeIntoOptions.Retry>
+                                <uix:VerifyExecutionTypeIntoOptions.Timeout>
+                                  <InArgument x:TypeArguments="x:Double" />
+                                </uix:VerifyExecutionTypeIntoOptions.Timeout>
+                              </uix:VerifyExecutionTypeIntoOptions>
+                            </uix:NTypeInto.VerifyOptions>
+                          </uix:NTypeInto>
+                          <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into 'editable text(6)'" EmptyFieldMode="SingleLine" sap:VirtualizedContainerService.HintSize="382,286" sap2010:WorkflowViewState.IdRef="NTypeInto_7" ScopeIdentifier="5b1b3016-44e5-4706-a6af-3c414e9553e4" Version="V4">
+                            <uix:NTypeInto.Target>
+                              <uix:TargetAnchorable CVScreenId="6771bbe3-9c10-4f99-9ba1-bc49afdee15b" ContentHash="cz2BB5oSlU-YO3nfYQl52A" CvElementArea="116, 433, 487, 36" CvType="InputBox" DesignTimeRectangle="117, 433, 486, 35" DesignTimeScaleFactor="1" ElementType="InputBox" FuzzySelectorArgument="&lt;ctrl name='ACME System 1 - Add Account' role='document' /&gt;&lt;ctrl automationid='' role='editable text' /&gt;" Guid="6fc329f8-deb9-48ec-b115-11423b8a974f" InformativeScreenshot="e3b88de466c28af0ad3d56a1216edabb.png" Reference="ID-yrITCO0O6bPjQTFY_8w/6RskX1VuWky_0AdKjwyDYQ" ScopeSelectorArgument="&lt;wnd app='browser.exe' cls='Chrome_WidgetWin_1' title='ACME System 1 - Add Account - Cốc Cốc' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+                                <uix:TargetAnchorable.Anchors>
+                                  <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                    <uix:Target CVScreenId="6771bbe3-9c10-4f99-9ba1-bc49afdee15b" CvTextArea="116, 412, 160, 16" CvTextArgument="Number of Dependents:" CvType="Text" DesignTimeRectangle="117, 408, 160, 21" ElementType="InputBox" FullSelectorArgument="&lt;ctrl name='ACME System 1 - Add Account' role='document' /&gt;&lt;ctrl idx='13' role='editable text' /&gt;" FuzzySelectorArgument="&lt;ctrl name='ACME System 1 - Add Account' role='document' /&gt;&lt;ctrl automationid='' role='editable text' /&gt;" Guid="ce39a222-646f-45ed-963c-984f28c2186a" SearchSteps="Selector, FuzzySelector, CV" />
+                                  </scg:List>
+                                </uix:TargetAnchorable.Anchors>
+                              </uix:TargetAnchorable>
+                            </uix:NTypeInto.Target>
+                            <uix:NTypeInto.Text>
+                              <InArgument x:TypeArguments="x:String">
+                                <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_22">Number</CSharpValue>
+                              </InArgument>
+                            </uix:NTypeInto.Text>
+                            <uix:NTypeInto.VerifyOptions>
+                              <uix:VerifyExecutionTypeIntoOptions DisplayName="{x:Null}" Mode="Appears">
+                                <uix:VerifyExecutionTypeIntoOptions.Retry>
+                                  <InArgument x:TypeArguments="x:Boolean" />
+                                </uix:VerifyExecutionTypeIntoOptions.Retry>
+                                <uix:VerifyExecutionTypeIntoOptions.Timeout>
+                                  <InArgument x:TypeArguments="x:Double" />
+                                </uix:VerifyExecutionTypeIntoOptions.Timeout>
+                              </uix:VerifyExecutionTypeIntoOptions>
+                            </uix:NTypeInto.VerifyOptions>
+                          </uix:NTypeInto>
+                          <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Mouse Scroll'" sap:VirtualizedContainerService.HintSize="382,225" sap2010:WorkflowViewState.IdRef="NClick_1" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="5b1b3016-44e5-4706-a6af-3c414e9553e4" Version="V4">
+                            <uix:NClick.Target>
+                              <uix:TargetAnchorable CVScreenId="6771bbe3-9c10-4f99-9ba1-bc49afdee15b" ContentHash="fFWBtKERd0Cn_B7xwJx0wA" CvElementArea="116, 481, 107, 37" CvTextArea="128, 493, 82, 13" CvTextArgument="Add Account" CvType="Button" DesignTimeRectangle="117, 482, 106, 35" DesignTimeScaleFactor="1" ElementType="Button" FullSelectorArgument="&lt;ctrl name='ACME System 1 - Add Account' role='document' /&gt;&lt;ctrl name='Add Account' role='push button' /&gt;" FuzzySelectorArgument="&lt;ctrl name='ACME System 1 - Add Account' role='document' /&gt;&lt;ctrl name='Add Account' role='push button' automationid='' check:text='Add Account' /&gt;" Guid="fd282536-3013-4f77-ae93-77860b484af5" InformativeScreenshot="125b5fcf0dcf7c70c5ea710544d49ca8.png" Reference="ID-yrITCO0O6bPjQTFY_8w/0VA9qYcahECl-qVTiHem3w" ScopeSelectorArgument="&lt;wnd app='browser.exe' cls='Chrome_WidgetWin_1' title='ACME System 1 - Add Account - Cốc Cốc' /&gt;" SearchSteps="Selector, FuzzySelector, CV" Version="V4" Visibility="Interactive" />
+                            </uix:NClick.Target>
+                            <uix:NClick.VerifyOptions>
+                              <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears">
+                                <uix:VerifyExecutionOptions.Retry>
+                                  <InArgument x:TypeArguments="x:Boolean" />
+                                </uix:VerifyExecutionOptions.Retry>
+                                <uix:VerifyExecutionOptions.Timeout>
+                                  <InArgument x:TypeArguments="x:Double" />
+                                </uix:VerifyExecutionOptions.Timeout>
+                              </uix:VerifyExecutionOptions>
+                            </uix:NClick.VerifyOptions>
+                          </uix:NClick>
+                          <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'OK'" sap:VirtualizedContainerService.HintSize="382,225" sap2010:WorkflowViewState.IdRef="NClick_2" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="5b1b3016-44e5-4706-a6af-3c414e9553e4" Version="V4">
+                            <uix:NClick.Target>
+                              <uix:TargetAnchorable CVScreenId="ec4ffb1e-3a99-4d6c-89b8-99049724c8ff" ContentHash="1MYOecPAGE2EeMpVMSAw7g" CvElementArea="762, 167, 78, 46" CvTextArea="789, 183, 22, 13" CvTextArgument="OK" CvType="Button" DesignTimeRectangle="769, 173, 64, 35" DesignTimeScaleFactor="1" ElementType="Button" FullSelectorArgument="&lt;ctrl name='acme-test.uipath.com cho biết' role='dialog' /&gt;&lt;ctrl name='OK' role='push button' /&gt;" FuzzySelectorArgument="&lt;ctrl name='acme-test.uipath.com cho biết' role='dialog' /&gt;&lt;ctrl name='OK' role='push button' automationid='' check:text='OK' /&gt;" Guid="e77564a8-8a6d-494a-8fbd-3ca1129bc20d" InformativeScreenshot="1ffa9cb0d04779f09bfd0e5e518eac8b.png" Reference="ID-yrITCO0O6bPjQTFY_8w/Li9VN6BeSU27_Iq87CjN6A" ScopeSelectorArgument="&lt;wnd app='browser.exe' cls='Chrome_WidgetWin_1' title='ACME System 1 - Add Account - Cốc Cốc' /&gt;" SearchSteps="Selector, FuzzySelector, CV" Version="V4" Visibility="Interactive">
+                                <uix:TargetAnchorable.Anchors>
+                                  <scg:List x:TypeArguments="uix:ITarget" Capacity="4">
+                                    <uix:Target CVScreenId="ec4ffb1e-3a99-4d6c-89b8-99049724c8ff" CvTextArea="415, 141, 134, 13" CvTextArgument="Account was created!" CvType="Text" DesignTimeRectangle="401, 137, 448, 20" FullSelectorArgument="&lt;ctrl name='acme-test.uipath.com cho biết' role='dialog' /&gt;&lt;ctrl idx='13' role='pane' /&gt;" FuzzySelectorArgument="&lt;ctrl name='acme-test.uipath.com cho biết' role='dialog' /&gt;&lt;ctrl automationid='' role='pane' check:text='Account was created!' /&gt;" Guid="4595efc4-1608-44d9-bc1a-954506e16b34" SearchSteps="Selector, FuzzySelector, CV" />
+                                  </scg:List>
+                                </uix:TargetAnchorable.Anchors>
+                              </uix:TargetAnchorable>
+                            </uix:NClick.Target>
+                            <uix:NClick.VerifyOptions>
+                              <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears">
+                                <uix:VerifyExecutionOptions.Retry>
+                                  <InArgument x:TypeArguments="x:Boolean" />
+                                </uix:VerifyExecutionOptions.Retry>
+                                <uix:VerifyExecutionOptions.Timeout>
+                                  <InArgument x:TypeArguments="x:Double" />
+                                </uix:VerifyExecutionOptions.Timeout>
+                              </uix:VerifyExecutionOptions>
+                            </uix:NClick.VerifyOptions>
+                          </uix:NClick>
+                          <uix:NMouseScroll KeyModifiers="{x:Null}" Direction="Down" DisplayName="Mouse Scroll" sap:VirtualizedContainerService.HintSize="382,260" sap2010:WorkflowViewState.IdRef="NMouseScroll_2" InteractionMode="HardwareEvents" MovementUnits="10" Version="V4">
+                            <uix:NMouseScroll.SearchedElement>
+                              <uix:SearchedElement>
+                                <uix:SearchedElement.Target>
+                                  <uix:TargetAnchorable CVScreenId="c024aebd-e1fa-4e01-9143-c709b98d8e2a" ContentHash="nAn_8iXHTkaHGUy-EboV9A" CvTextArea="47, 186, 316, 31" CvTextArgument="Bank - Add Account" CvType="Text" DesignTimeRectangle="47, 183, 1141, 50" DesignTimeScaleFactor="1" FullSelectorArgument="&lt;ctrl name='ACME System 1 - Add Account' role='document' /&gt;&lt;ctrl name='Bank - Add Account' role='grouping' /&gt;" FuzzySelectorArgument="&lt;ctrl name='ACME System 1 - Add Account' role='document' /&gt;&lt;ctrl name='Bank - Add Account' role='grouping' automationid='' check:text='Bank - Add Account' /&gt;" Guid="0cda2678-c99d-4330-9865-836375d518fb" InformativeScreenshot="75e01c2a91cda2e9b996ff340d0b3179.png" Reference="ID-yrITCO0O6bPjQTFY_8w/VclXKZGoWkKg2Zyauy9JCg" ScopeSelectorArgument="&lt;wnd app='browser.exe' cls='Chrome_WidgetWin_1' title='ACME System 1 - Add Account - Cốc Cốc' /&gt;" SearchSteps="Selector, FuzzySelector, CV" Version="V4" Visibility="Interactive" />
+                                </uix:SearchedElement.Target>
+                                <uix:SearchedElement.Timeout>
+                                  <InArgument x:TypeArguments="x:Double" />
+                                </uix:SearchedElement.Timeout>
+                              </uix:SearchedElement>
+                            </uix:NMouseScroll.SearchedElement>
+                          </uix:NMouseScroll>
+                        </Sequence>
+                      </ActivityAction>
+                    </uix:NApplicationCard.Body>
+                    <uix:NApplicationCard.TargetApp>
+                      <uix:TargetApp Area="-8, -8, 1296, 696" ContentHash="sjmUMnGumUuHC6E3U4berg" FilePath="C:\\Program Files\\CocCoc\\Browser\\Application\\browser.exe" IconBase64="iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAZiSURBVFhHpVf7T5NnFPZXXTb3P8xs2X7cL1uyZO6S6ZxuEQUvIJuCGKPBy2QwwTkI6BS5jSEEBVw2NxfF6YKLTq7l0hbKRQqi3ISiUC6lUAql9PbsnPf72lJaisanedL0fU/f83znPe8577fqeQHgdeIeYjGxhWgkOokvg1Py8suDjN4m/kqctzmt6DG2oGroOgZNj3gBCQ477G21cOp18oAXDXolcjvyka3NR5a2ABntheg09siziJXd+IMmXyFmE+0j5h7c7L6AVOV2JNV9hZN1W1HWX8ILCMz/lg7T3vdgivkQzokReRQYnh3G3qooRFRGYXdFNHZUxCC0/AAqhxt4eob4muzOFzTxJrFr1mbEre6zSG34Asn1m3G6fgtOyQKuPWZtEmZPR0oCiI6ednkUyNX+jK8r93oE7CQBZbpyeRYXZXe+oIl3iZO66TbkanbgTMPnJGCTn4CijmSxCsMcv104N8dtBVxSWvSZerGv6huPgPDK/bg3VCnmZLwju/SCBvnJJ7snFchUb8I55YZlBeS0HherMGaObBICrHc4VSScbz1D4ZcERFZGo3q4Tp4RqJRdekGDa4hdQ6Y2ZKs3Il35WUAB7hxIU0eJlRgzB9bDFP0BXKZJ8VtreIDoqkghgHOgnhJxCUJlt17QYNacbRKFzduQqfp0iQBvDrgFnKwLhYs+cDrE01suJoqVeSxFkygERFdHoWlMI8aX4LzsVgINvEW03+1NRbbqk6AC3FuQUBsCi30WLsusEGDvkhypR+sRU70HB2ui0DbRKsYYrvk52DRVcE1N8M8F4huyeyHgyvhsN3LVHy8jwLsFyQ2huNVbgMdG7+L2h03St9OOJNVRHFbsQ+ekVowxHLpuT6LOHNsM2Kw8fNntfC1xvrzvDAn4aImAjT4CirUJmLaKJwgIw/w4ElVH0D3lLVILNbdFfWDngvvep1zhIoo54qssIMJOFa5Qs1ESoA4cgSvaeHpCjhwl3YIR5bq/UNx5FiUP01Hz7F9YHfNizg2X1QLLpWSvY6I5IUwIWoRdLKD4qUmDvMb1ywo4pwqBSX7yJ9MdSFFFiByIq92ObxWhOKrYgeTGWIxb9MKGa4H5VLjklL6tty7B+bRPmvPFZRbQ0jryB/LUsoAAOXC3P09Yz9qmkaYK9yRhXO02j4DYmp1I03wHp8shbG3q/wL2BoY4PRKaWYChZuCCNwIBBPQapSRTPL3uOYa+AsKEgEM1u6kGcKP0xcS8AWo6jld7S5HcnImI6mOoGBa1wcACnPd7fwwaAYNliI1x7dFZn2O4eAvcAsoGSoWtfm4EWQ8ycbgu1q8ZhZQfROnAPTZzCgHlfSlBIzA+N8jGuPH4gkdAfIAtYAF3dVKSKUcbPKU4kIC/B+6zmRAwWTeYEzQJuwy1bAyN/t6KEeg3Sb3+Zv91n2a0VED5M9GSxRa0aEdLg27Bze6f2Fgcw5yWQ4si4BYg5UBBR7qw4yRLUsf7RYDbsVvAQ2Mvm4okLBozdwUVkKbcgpFZ6RhNWceQ13bCLwKF5NzqsAgbpb7W04wCRSCs4jDmHaIaFrGAcBed25KWkGW3gAtRbst+mKkAMdi+x9iGiqFSup7dxuCM54oFnXkAsbX7gwpIbsmRrRHOAkQpbtAVBBEgNaMsTRQVIm+NXwwOu0qvwLG6aNGMgglQ6Bv5Lxyute5+UGxeGMPFpg0Bt2BxM+IkLGhPQOXQDbSN16F5TIE7T/5EatNxkYQHq8ODCjhUnwiHVKxKhHMG/eCbkF05VLSCgC+XnAL/Y7iSAOVoMzu3sU/ZvQQayHBQll/Vxiy7BYsvJIGP4a6gAnI6Ctk5I1N26wUNriZ2TltHUNAcJgvwbcf+Ap4/AicbUyjzRcfsIK6R3fqCJtYRJwyWQeQ37wwQgaVb4F+IAglIakrGjM3MzrmlrpPdBQYZ8LV8YmZhHL93HPfbghfNgfzOAveTs/N3ZTfBQYYciQ4+700jt5HRSP3+uXLAK+B71Qloxj0X0k5i8CdfCvoDX9MzibYFqnBNI3dwqT0OP9TzjThwBI4oIvFL+3m6CSvdR81OzCCulpd9cdCf+Yjyi6Cosxa7GX1T7WjSl0Px7B+6jpWhcbQGT0zdWJCvbASOOb9F+x61lwEtxhUznFhE5MNsIPJ7GJPfSPgmwnNsI1W4FbFq1f8F66PTWqqkUAAAAABJRU5ErkJggg==" InformativeScreenshot="80b6f2376d7bfe5497b442ca7ebd1750.png" Reference="ID-yrITCO0O6bPjQTFY_8w/VxDj9zw0hEyTj5ULwWqLjQ" Selector="&lt;wnd app='browser.exe' cls='Chrome_WidgetWin_1' title='ACME System 1 - Add Account - Cốc Cốc' /&gt;" Title="ACME System 1 - Add Account - Cốc Cốc" Version="V1" />
+                    </uix:NApplicationCard.TargetApp>
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                  </uix:NApplicationCard>
+                  <ui:SetTransactionStatus ContinueOnError="{x:Null}" Reason="{x:Null}" ServiceBaseAddress="{x:Null}" TimeoutMS="{x:Null}" DisplayName="Set Transaction Status" ErrorType="Business" FolderPath="DemoRobotFolder" sap:VirtualizedContainerService.HintSize="479,214" sap2010:WorkflowViewState.IdRef="SetTransactionStatus_2" Status="Successful">
+                    <ui:SetTransactionStatus.Analytics>
+                      <scg:Dictionary x:TypeArguments="x:String, InArgument" />
+                    </ui:SetTransactionStatus.Analytics>
+                    <ui:SetTransactionStatus.Output>
+                      <scg:Dictionary x:TypeArguments="x:String, InArgument" />
+                    </ui:SetTransactionStatus.Output>
+                    <ui:SetTransactionStatus.TransactionItem>
+                      <InArgument x:TypeArguments="ui:QueueItem">
+                        <CSharpValue x:TypeArguments="ui:QueueItem" sap2010:WorkflowViewState.IdRef="CSharpValue`1_23">outputTransaction</CSharpValue>
+                      </InArgument>
+                    </ui:SetTransactionStatus.TransactionItem>
+                  </ui:SetTransactionStatus>
+                </Sequence>
+              </TryCatch.Try>
+              <TryCatch.Catches>
+                <Catch x:TypeArguments="s:Exception" sap:VirtualizedContainerService.HintSize="517,22" sap2010:WorkflowViewState.IdRef="Catch`1_1">
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                      <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                  <ActivityAction x:TypeArguments="s:Exception">
+                    <ActivityAction.Argument>
+                      <DelegateInArgument x:TypeArguments="s:Exception" Name="exception" />
+                    </ActivityAction.Argument>
+                    <ui:SetTransactionStatus ContinueOnError="{x:Null}" ServiceBaseAddress="{x:Null}" TimeoutMS="{x:Null}" DisplayName="Set Transaction Status" ErrorType="Business" FolderPath="DemoRobotFolder" sap:VirtualizedContainerService.HintSize="394,242" sap2010:WorkflowViewState.IdRef="SetTransactionStatus_1" Reason="Data fail" Status="Failed">
+                      <ui:SetTransactionStatus.Analytics>
+                        <scg:Dictionary x:TypeArguments="x:String, InArgument" />
+                      </ui:SetTransactionStatus.Analytics>
+                      <ui:SetTransactionStatus.Output>
+                        <scg:Dictionary x:TypeArguments="x:String, InArgument" />
+                      </ui:SetTransactionStatus.Output>
+                      <ui:SetTransactionStatus.TransactionItem>
+                        <InArgument x:TypeArguments="ui:QueueItem">
+                          <CSharpValue x:TypeArguments="ui:QueueItem" sap2010:WorkflowViewState.IdRef="CSharpValue`1_14">outputTransaction</CSharpValue>
+                        </InArgument>
+                      </ui:SetTransactionStatus.TransactionItem>
+                    </ui:SetTransactionStatus>
+                  </ActivityAction>
+                </Catch>
+              </TryCatch.Catches>
+            </TryCatch>
+          </Sequence>
+        </If.Then>
+        <If.Else>
+          <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="585,173" sap2010:WorkflowViewState.IdRef="Sequence_6">
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+            <TerminateWorkflow DisplayName="Terminate Workflow" sap:VirtualizedContainerService.HintSize="382,113" sap2010:WorkflowViewState.IdRef="TerminateWorkflow_1" Reason="Error" />
+          </Sequence>
+        </If.Else>
+      </If>
+    </Sequence>
+  </Sequence>
+</Activity>

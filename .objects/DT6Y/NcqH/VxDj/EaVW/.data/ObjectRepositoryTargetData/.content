@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="Sj0SNJlu-kedhiYjFV6Ctg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="0958700f-49b0-47d5-afff-cf43ccbd6b9e" CvElementArea="116, 383, 487, 36" CvType="InputBox" DesignTimeRectangle="117, 383, 486, 35" DesignTimeScaleFactor="1" ElementType="InputBox" FuzzySelectorArgument="&lt;ctrl name='ACME System 1 - Add Account' role='document' /&gt;&lt;ctrl automationid='' role='editable text' /&gt;" Guid="219c4658-7275-4178-ab9f-82680773be5b" ScopeSelectorArgument="&lt;wnd app='browser.exe' cls='Chrome_WidgetWin_1' title='ACME System 1 - Add Account - Cốc Cốc' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="0958700f-49b0-47d5-afff-cf43ccbd6b9e" CvTextArea="116, 362, 78, 13" CvTextArgument="First Name:" CvType="Text" DesignTimeRectangle="116, 362, 78, 13" ElementType="InputBox" FuzzySelectorArgument="&lt;ctrl name='ACME System 1 - Add Account' role='document' /&gt;&lt;ctrl role='editable text' automationid='' /&gt;" Guid="d834b0b9-9753-4462-add3-36b0d5e7db6a" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="9b1fd33c67100309ae6c2037f3853025.png" xmlns="">0jIHUSt2sY06ulVq7LJtRvA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

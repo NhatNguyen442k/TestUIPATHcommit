@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="1MYOecPAGE2EeMpVMSAw7g" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="ec4ffb1e-3a99-4d6c-89b8-99049724c8ff" CvElementArea="762, 167, 78, 46" CvTextArea="789, 183, 22, 13" CvTextArgument="OK" CvType="Button" DesignTimeRectangle="769, 173, 64, 35" DesignTimeScaleFactor="1" ElementType="Button" FullSelectorArgument="&lt;ctrl name='acme-test.uipath.com cho biết' role='dialog' /&gt;&lt;ctrl name='OK' role='push button' /&gt;" FuzzySelectorArgument="&lt;ctrl name='acme-test.uipath.com cho biết' role='dialog' /&gt;&lt;ctrl name='OK' role='push button' automationid='' check:text='OK' /&gt;" Guid="e77564a8-8a6d-494a-8fbd-3ca1129bc20d" ScopeSelectorArgument="&lt;wnd app='browser.exe' cls='Chrome_WidgetWin_1' title='ACME System 1 - Add Account - Cốc Cốc' /&gt;" SearchSteps="Selector, FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="ec4ffb1e-3a99-4d6c-89b8-99049724c8ff" CvTextArea="415, 141, 134, 13" CvTextArgument="Account was created!" CvType="Text" DesignTimeRectangle="401, 137, 448, 20" FullSelectorArgument="&lt;ctrl name='acme-test.uipath.com cho biết' role='dialog' /&gt;&lt;ctrl idx='13' role='pane' /&gt;" FuzzySelectorArgument="&lt;ctrl name='acme-test.uipath.com cho biết' role='dialog' /&gt;&lt;ctrl automationid='' role='pane' check:text='Account was created!' /&gt;" Guid="4595efc4-1608-44d9-bc1a-954506e16b34" SearchSteps="Selector, FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="1ffa9cb0d04779f09bfd0e5e518eac8b.png" xmlns="">02C4yhsN1Qk-FfTFWc7mYnw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

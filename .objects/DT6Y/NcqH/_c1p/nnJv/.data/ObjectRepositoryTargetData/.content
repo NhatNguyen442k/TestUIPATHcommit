@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="I5RYnyygx0mBBIclfqTuOw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="1b583b3a-358b-49b5-b948-d344641f3849" CvElementArea="117, 388, 487, 37" CvType="InputBox" DesignTimeRectangle="117, 389, 486, 35" DesignTimeScaleFactor="1" ElementType="InputBox" FullSelectorArgument="&lt;ctrl name='ACME System 1 - Log In' role='document' /&gt;&lt;ctrl name='Email:' role='editable text' /&gt;" FuzzySelectorArgument="&lt;ctrl name='ACME System 1 - Log In' role='document' /&gt;&lt;ctrl name='Email:' role='editable text' automationid='' /&gt;" Guid="f203c6f6-ca2b-46ff-9e20-f2f059add7d1" ScopeSelectorArgument="&lt;wnd app='browser.exe' cls='Chrome_WidgetWin_1' title='ACME System 1 - Log In - Cốc Cốc' /&gt;" SearchSteps="Selector, FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="1b583b3a-358b-49b5-b948-d344641f3849" CvTextArea="117, 368, 42, 13" CvTextArgument="Email:" CvType="Text" DesignTimeRectangle="117, 364, 43, 21" ElementType="InputBox" FullSelectorArgument="&lt;ctrl name='ACME System 1 - Log In' role='document' /&gt;&lt;ctrl role='editable text' /&gt;" FuzzySelectorArgument="&lt;ctrl name='ACME System 1 - Log In' role='document' /&gt;&lt;ctrl role='editable text' automationid='' /&gt;" Guid="94c540eb-b133-4472-a3df-4fcc3fad24c6" SearchSteps="Selector, FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="9a42c1bbb0f74f348a9a0ec46bfca009.png" xmlns="">0i0tg34mg7Uy6diz7PQY1yQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

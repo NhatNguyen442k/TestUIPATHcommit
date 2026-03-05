@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Button 'Check Inventory'",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "kFzhntVIEU-7j_WKVrK_VA",
+  "Reference": "ID-yrITCO0O6bPjQTFY_8w/kFzhntVIEU-7j_WKVrK_VA",
+  "ParentRef": "ID-yrITCO0O6bPjQTFY_8w/oKp1P6Qzzk2R_Bx-VaQJCQ",
+  "Created": "2026-03-04T06:09:20.8475062Z",
+  "Updated": "2026-03-04T06:09:20.8475062Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.14.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

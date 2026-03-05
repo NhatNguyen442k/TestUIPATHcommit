@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="fFWBtKERd0Cn_B7xwJx0wA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="6771bbe3-9c10-4f99-9ba1-bc49afdee15b" CvElementArea="116, 481, 107, 37" CvTextArea="128, 493, 82, 13" CvTextArgument="Add Account" CvType="Button" DesignTimeRectangle="117, 482, 106, 35" DesignTimeScaleFactor="1" ElementType="Button" FullSelectorArgument="&lt;ctrl name='ACME System 1 - Add Account' role='document' /&gt;&lt;ctrl name='Add Account' role='push button' /&gt;" FuzzySelectorArgument="&lt;ctrl name='ACME System 1 - Add Account' role='document' /&gt;&lt;ctrl name='Add Account' role='push button' automationid='' check:text='Add Account' /&gt;" Guid="fd282536-3013-4f77-ae93-77860b484af5" ScopeSelectorArgument="&lt;wnd app='browser.exe' cls='Chrome_WidgetWin_1' title='ACME System 1 - Add Account - Cốc Cốc' /&gt;" SearchSteps="Selector, FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="125b5fcf0dcf7c70c5ea710544d49ca8.png" xmlns="">07J6zanF580iEdhsQkMOFHw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">MouseScrollSearchedElement</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>
